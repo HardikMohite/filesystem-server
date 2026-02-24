@@ -47,7 +47,8 @@ server.tool(
   "read_file_mcp",
   {
     filePath: z.string().describe("Path to the file to read"),
-  },\n  async ({ filePath }) => {
+  },
+  async ({ filePath }) => {
     try {
       const content = await fs.readFile(filePath, 'utf-8');
       return {
